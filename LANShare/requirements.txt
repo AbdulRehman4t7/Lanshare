@@ -1,0 +1,4 @@
+# LANShare requirements
+PySide6>=6.5          # GUI (Qt for Python)
+psutil>=5.9           # exact network-interface info for auto-discovery (optional but recommended)
+pyinstaller>=6.0      # only needed to build the .exe (build_exe.bat)

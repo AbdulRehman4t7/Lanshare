@@ -1,0 +1,6 @@
+scenario,files,bytes,seconds,MB_per_s,Mbps,verified,mode
+1. One large file (256 MB),1,268435456,0.584,438.03,3674.5,True,loopback
+2. 1000 small files (64 KB each),1000,65536000,0.278,224.85,1886.2,True,loopback
+3. Nested mixed folder (32 files),32,195309568,1.305,142.75,1197.5,True,loopback
+4. Multi-file selection (6 x 40 MB),6,251658240,0.562,426.98,3581.8,True,loopback
+5. Same small files + Compress to ZIP,1000,65536000,0.657,95.11,797.9,True,loopback
